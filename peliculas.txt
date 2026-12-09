@@ -2,3 +2,6 @@ Lista de películas:
 -pocooi
 -gatos
 -periquitos
+- Harry Potter
+- La bola negra
+- Jumanji
