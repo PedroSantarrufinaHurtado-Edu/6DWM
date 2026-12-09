@@ -1,1 +1,4 @@
 Discos
+Disco 1 
+Dsico 2
+Disco 3
