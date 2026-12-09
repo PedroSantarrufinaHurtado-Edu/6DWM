@@ -31,10 +31,12 @@ Listas de comprobación:
 - Elementos de lista
 - Elementos de lista
 
-  1. Elemento 1
-  2. Elemento 2
-  3. Elemento 3
-  4. Elemento 4
+1. Elemento 1
+2. Elemento 2
+3. Elemento 3
+  1. Subelemento 1
+  2. Subelemento 2  
+5. Elemento 4
 
   ### Fragmento de código:
   ---
