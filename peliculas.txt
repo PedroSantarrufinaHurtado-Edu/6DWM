@@ -5,3 +5,9 @@ Lista de películas:
 Peli 2
 Peli 3
 Peli 4
+-pocooi
+-gatos
+-periquitos
+- Harry Potter
+- La bola negra
+- Jumanji

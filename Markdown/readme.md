@@ -1,4 +1,4 @@
-# Título 1 - Ejemplos de formato con Markdown
+# Título 1 - Ejemplos de formato con Markdown 🎅
 
 Repositorio de prueba para la práctica III de GIT
 
@@ -31,10 +31,12 @@ Listas de comprobación:
 - Elementos de lista
 - Elementos de lista
 
-  1. Elemento 1
-  2. Elemento 2
-  3. Elemento 3
-  4. Elemento 4
+1. Elemento 1
+2. Elemento 2
+3. Elemento 3
+    1. Subelemento 1
+    2. Subelemento 2  
+5. Elemento 4
 
   ### Fragmento de código:
   ---
