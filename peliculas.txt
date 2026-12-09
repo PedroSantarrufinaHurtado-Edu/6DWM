@@ -1,4 +1,10 @@
 Lista de películas:
+- Shreck
+- Shreck II
+- El reotrno del Rey
+Peli 2
+Peli 3
+Peli 4
 -pocooi
 -gatos
 -periquitos
