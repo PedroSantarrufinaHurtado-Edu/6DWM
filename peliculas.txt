@@ -20,3 +20,6 @@ Peli 4
 - Interstellar
 - Toy Story
 - Romeo y Julieta
+- Creed
+- Gran Turismo
+- Cars

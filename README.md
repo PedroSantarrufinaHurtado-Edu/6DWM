@@ -10,4 +10,5 @@
 * Javier Alfaro Madero
 * India Carrión García
 * Javier Espejo Platero
+* Jose Valenciano Cordoba
 
