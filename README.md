@@ -7,3 +7,4 @@ Repositorio para entornos de desarrollo del grupo 6DWM
 - Hector cobo
 - Javier López Cañada
 - Javier Alfaro Madero
+- India Carrión García
