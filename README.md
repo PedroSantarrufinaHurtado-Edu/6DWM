@@ -12,3 +12,5 @@
 * Javier Espejo Platero
 * Jose Valenciano Cordoba
 * Antonio López Ramos
+* Daniel Solana Martínez
+
