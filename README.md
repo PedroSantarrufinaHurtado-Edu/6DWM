@@ -5,9 +5,13 @@
 * Pedro Santarrufina
 * Andreu Comes Moreno
 * Pedro Santarrufina Hurtado
-* Héctor Cobo
+* Hector cobo
 * Javier López Cañada
 * Javier Alfaro Madero
 * India Carrión García
+* Javier Espejo Platero
+* Jose Valenciano Cordoba
+* Antonio López Ramos
+* Daniel Solana Martínez
 * Aday Groot Colodro
 
