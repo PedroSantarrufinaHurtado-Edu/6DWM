@@ -11,4 +11,5 @@
 * India Carrión García
 * Javier Espejo Platero
 * Jose Valenciano Cordoba
+* Daniel Solana Martínez
 
